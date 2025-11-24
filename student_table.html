@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        Student Record
+    </title>
+</head>
+
+<body>
+    <h2>
+        Student Information Table
+    </h2>
+    <table style = "border: 2px solid black; width: 75% ; border-collapse: collapse ; background-color: lightgreen; text-align: center; text-spacing-trim: normal;">
+        <style>
+            th { border: 2px solid black; background-color: aqua; text-decoration-color: blue; font-size: medium; padding: 7px ; }
+            td {text-align: center; font-style: oblique; padding: 10px;}
+        </style>
+        <tr>
+            <th>Student ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Marks</th>
+            <th>City</th>
+        </tr>
+        <tr>
+            <th>1005</th>
+            <th>Ali</th>
+            <th>17</th>
+            <th>Male</th>
+            <th>492</th>
+            <th>Karachi</th>
+        </tr>
+        <tr>
+            <th>2004</th>
+            <th>Ahmad</th>
+            <th>18</th>
+            <th>Male</th>
+            <th>502</th>
+            <th>Islamabad</th>
+        </tr>
+        <tr>
+            <th>2583</th>
+            <th>Maryam</th>
+            <th>17</th>
+            <th>Female</th>
+            <th>539</th>
+            <th>Peshawar</th>
+        </tr>
+        <tr>
+            <th>1893</th>
+            <th>Salman</th>
+            <th>19</th>
+            <th>Male</th>
+            <th>439</th>
+            <th>Lahore</th>
+        </tr>
+        <tr>
+            <th>1562</th>
+            <th>Ayesha</th>
+            <th>18</th>
+            <th>Female</th>
+            <th>483</th>
+            <th>Multan</th>
+        </tr>
+    </table>
+    <button onclick="showStudentInfo()">Show Student Info</button>
+    <button onclick="showLabInfo()">Show Lab Info</button>
+    <button onclick="customalert()">Custom Alert</button>
+    <script>
+        function showStudentInfo() {
+        console.log("Displaying student information...");
+        window.alert("This webpage displays student records in an HTML table.");
+        }
+        function showLabInfo() {
+        console.log("Displaying lab information...");
+        window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+        }
+        function customalert() {
+        console.log("Displaying Custom Alert...");
+        window.alert("HI! Ameer");
+        }
+    </script>
+</body>
+
+</html>
